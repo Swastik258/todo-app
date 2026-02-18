@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: #020617;
+  --surface-2: #0f172a;
+  --accent: #67e8f9;
+}
+
+body {
+  font-family: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+  background: radial-gradient(circle at 10% 10%, #082f49 0%, transparent 34%),
+    radial-gradient(circle at 90% 25%, #3f1d2e 0%, transparent 28%), var(--surface);
+  color: #f8fafc;
+}
+
+.bg-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(45px);
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+.bg-orb-a {
+  width: 16rem;
+  height: 16rem;
+  left: -2rem;
+  top: 2rem;
+  background: #22d3ee;
+}
+
+.bg-orb-b {
+  width: 18rem;
+  height: 18rem;
+  right: -4rem;
+  top: 10rem;
+  background: #f43f5e;
+}
+
+.bg-orb-c {
+  width: 14rem;
+  height: 14rem;
+  left: 48%;
+  bottom: -4rem;
+  background: #6366f1;
+}
+
+.task-card {
+  animation-duration: 0.45s;
+  animation-fill-mode: both;
+}
+
+.animate-rise {
+  animation-name: rise;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
